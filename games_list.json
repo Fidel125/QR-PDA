@@ -3,7 +3,7 @@
     "id": "SCP_2026",
     "title": "Тестовая игра",
     "description": "Тестовый полигон. Проверка связи и QR-точек.",
-    "zip_url": "https://github.com/Fidel125/QR-PDA/raw/main/SCP2026.zip",
-    "size_mb": 7
+    "zip_url": "https://github.com/Fidel125/QR-PDA/blob/main/SCP_2026.zip",
+    "size_mb": 2
   }
 ]
